@@ -16,10 +16,14 @@ In a real-world room, ceiling corners seem to be ideal places for landmarks.  So
 
 ![](https://github.com/mwgit00/poz/blob/master/docs/floor_plan.png)
 
+### Coordinate System
+
 The default orientation for the camera is pointing straight ahead.  The camera image plane is the X, Y plane.  X is the horizontal axis with positive values going to the right.  Y is the vertical axis with positive values going down.  This is typical for cameras where pixel (0, 0) is in the top left corner.  Staying consistent with this convention and applying the right-hand rule, the Z (depth) axis points away from the camera.
 
 Based on the X, Y, Z coordinate system described above, the robot's world position is in the X, Z plane.  In the diagram above, the lower left is position (0, 0).  Positive Z goes up and positive X goes to the right.  The blue dots are "fixed" landmarks with known world positions and orientations.  Red dots are landmarks that appear to the "left" of the fixed landmarks.  Green dots appear to the "right" of fixed landmarks.  The black spots are the two test positions.
 
 A fixed landmark and either a left or right landmark can be used for triangulation.  The math is a little different depending on which side has the fixed landmark.  All landmarks are visible at some world azimuth from the two test positions.  The routine solves for that azimuth as well as the (X, Z) positions.
+
+### Future Development
 
 I still need to build the robot.
